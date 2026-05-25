@@ -1,0 +1,95 @@
+:root {
+  /* ═══ BACKGROUNDS ═══ */
+  --bg-page: #08080C;
+  --bg-sidebar: #0A0A10;
+  --bg-header: rgba(8, 8, 12, 0.8);
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --bg-card-hover: rgba(255, 255, 255, 0.05);
+  --bg-card-elevated: rgba(255, 255, 255, 0.06);
+  --bg-input: rgba(255, 255, 255, 0.04);
+  --bg-input-focus: rgba(255, 255, 255, 0.06);
+  --bg-table-header: rgba(255, 255, 255, 0.04);
+  --bg-table-row-hover: rgba(255, 255, 255, 0.02);
+  --bg-sidebar-active: rgba(255, 255, 255, 0.06);
+  --bg-sidebar-hover: rgba(255, 255, 255, 0.03);
+  --bg-badge: rgba(14, 202, 187, 0.12);
+  --bg-icon-container: rgba(14, 202, 187, 0.10);
+  --bg-toast: #0E1117;
+
+  /* ═══ BORDERS ═══ */
+  --border-card: rgba(255, 255, 255, 0.08);
+  --border-card-hover: rgba(255, 255, 255, 0.15);
+  --border-input: rgba(255, 255, 255, 0.10);
+  --border-input-focus: rgba(14, 202, 187, 0.50);
+  --border-divider: rgba(255, 255, 255, 0.06);
+  --border-table: rgba(255, 255, 255, 0.04);
+  --border-sidebar: rgba(255, 255, 255, 0.06);
+
+  /* ═══ TEXT ═══ */
+  --text-primary: #FFFFFF;
+  --text-secondary: rgba(255, 255, 255, 0.60);
+  --text-tertiary: rgba(255, 255, 255, 0.40);
+  --text-disabled: rgba(255, 255, 255, 0.20);
+  --text-accent: #0ECABB;
+
+  /* ═══ ACCENT ═══ */
+  --accent: #0ECABB;
+  --accent-hover: #12E0CF;
+  --accent-dim: rgba(14, 202, 187, 0.15);
+  --accent-glow: rgba(14, 202, 187, 0.06);
+
+  /* ═══ SEMANTIC ═══ */
+  --success: #0ECABB;
+  --error: #FF6B6B;
+  --error-dim: rgba(255, 107, 107, 0.15);
+  --warning: #D4A843;
+  --warning-dim: rgba(212, 168, 67, 0.15);
+  --info: #5FAAA2;
+  --info-dim: rgba(95, 170, 162, 0.15);
+
+  /* ═══ FORMAT COLORS ═══ */
+  --fmt-howto: #0ECABB;
+  --fmt-howto-bg: rgba(14, 202, 187, 0.12);
+  --fmt-opinion: #FF6B6B;
+  --fmt-opinion-bg: rgba(255, 107, 107, 0.12);
+  --fmt-comparison: #2B897F;
+  --fmt-comparison-bg: rgba(43, 137, 127, 0.12);
+  --fmt-listicle: #5FAAA2;
+  --fmt-listicle-bg: rgba(95, 170, 162, 0.12);
+  --fmt-glossary: #D4A843;
+  --fmt-glossary-bg: rgba(212, 168, 67, 0.12);
+  --fmt-checklist: #7EDDD3;
+  --fmt-checklist-bg: rgba(126, 221, 211, 0.12);
+
+  /* ═══ CHART COLORS ═══ */
+  --chart-clicks: #0ECABB;
+  --chart-impressions: #5FAAA2;
+  --chart-ctr: #C6FFF8;
+  --chart-position: #FCFFBF;
+
+  /* ═══ SHADOWS ═══ */
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-card-glow: 0 0 80px rgba(14, 202, 187, 0.05);
+  --shadow-input-focus: 0 0 12px rgba(14, 202, 187, 0.12);
+  --shadow-dropdown: 0 8px 30px rgba(0, 0, 0, 0.5);
+
+  /* ═══ RADII ═══ */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* ═══ SPACING ═══ */
+  --space-card-padding: 24px;
+  --space-card-gap: 16px;
+  --space-section-gap: 32px;
+
+  /* ═══ TYPOGRAPHY ═══ */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', 'JetBrains Mono', monospace;
+
+  /* ═══ GLOW GRADIENTS ═══ */
+  --glow-teal: radial-gradient(ellipse 600px 400px at 25% 20%, rgba(14, 202, 187, 0.04), transparent);
+  --glow-teal-secondary: radial-gradient(ellipse 400px 300px at 75% 60%, rgba(14, 202, 187, 0.02), transparent);
+}
